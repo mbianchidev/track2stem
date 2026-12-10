@@ -218,6 +218,22 @@ Backend and processor share `uploads` and `outputs` volumes at `/app/uploads` an
 
 Nginx serves the production frontend and proxies `/api` to the backend. Vite uses its development proxy for the same path. The processor is not exposed on a host port.
 
+## Project website
+
+The landing page at https://track2stem.synctune.it is plain HTML, CSS and JavaScript in `website/`, with no build step or dependencies. Preview it locally:
+
+```bash
+python3 -m http.server 8000 --directory website
+```
+
+Check links, assets, scripts and the `CNAME` file with Node.js:
+
+```bash
+node scripts/check_website.mjs
+```
+
+The [Website workflow](../.github/workflows/website.yml) runs that check on pull requests touching `website/`, and deploys to GitHub Pages on pushes to `main`. Pages uses **GitHub Actions** as its source and the custom domain `track2stem.synctune.it`, served by a `CNAME` record to `mbianchidev.github.io` in the `synctune.it` zone on Vercel DNS. The site copies `frontend/public/logo.svg`, `favicon.svg` and `docs/images/track2stem.png` into `website/assets/`; refresh them there when the originals change.
+
 ## Documentation screenshot
 
 [The README screenshot](images/track2stem.png) is captured from the real frontend in headless Chromium. It shows a generated WAV, its source waveform, six actual Demucs outputs, instrument controls, real analysis/notation exports and recent-job metadata. The browser test uploads and processes the generated fixture through Go and Flask; no completed jobs or separation results are fabricated.

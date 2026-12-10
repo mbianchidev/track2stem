@@ -20,5 +20,6 @@
 | [Contributing](../CONTRIBUTING.md) | Contribution workflow, code standards, and review expectations |
 | [Agent instructions](../AGENTS.md) | Repository-specific guidance for coding agents |
 | [Roadmap](roadmap.md) | Planned work, kept separate from implemented features |
+| [Project website](development.md#project-website) | Static landing page in `website/`, published to https://track2stem.synctune.it |
 
 The [MIT License](../LICENSE) covers Track2stem. This repository provides a source-based Compose setup, not a hosted separation service.

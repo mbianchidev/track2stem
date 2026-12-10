@@ -6,7 +6,7 @@ Track2stem is a self-hosted web application for musicians and audio enthusiasts 
 
 Also available as a VST.
 
-[Documentation](docs/README.md) | [DAW plugin](docs/native-plugin.md) | [Report a bug](https://github.com/mbianchidev/track2stem/issues) | [Roadmap](docs/roadmap.md)
+[Website](https://track2stem.synctune.it) | [Documentation](docs/README.md) | [DAW plugin](docs/native-plugin.md) | [Report a bug](https://github.com/mbianchidev/track2stem/issues) | [Roadmap](docs/roadmap.md)
 
 ![Track2stem studio workspace with a generated source waveform, separation settings, and output area](docs/images/track2stem.png)
 
