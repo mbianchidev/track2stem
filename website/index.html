@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Track2stem: split any track into stems, on your own machine</title>
+  <meta name="description" content="Open source, self-hosted stem separation. Upload a song, pick a Demucs model, download vocals, drums, bass, guitar, piano and more. Web app and macOS VST3/AU plugin.">
+  <link rel="canonical" href="https://track2stem.synctune.it/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Track2stem">
+  <meta property="og:description" content="Open source, self-hosted stem separation for musicians. Free, no limits.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://track2stem.synctune.it/">
+  <meta property="og:image" content="https://track2stem.synctune.it/assets/track2stem.png">
+  <meta name="theme-color" content="#15171a">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="./" aria-label="Track2stem home"><img src="assets/logo.svg" alt="Track2stem" width="180" height="40"></a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#start">Get started</a></li>
+          <li><a href="#plugin">Plugin</a></li>
+          <li><a class="btn btn-ghost" href="https://github.com/mbianchidev/track2stem">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Open source stem separation</p>
+          <h1>Turn any track into <span class="accent">stems</span>. Free, local, no limits.</h1>
+          <p class="lead">Upload a song, choose a Demucs model, and download vocals, drums, bass, guitar, piano and the rest as separate files. Or isolate one instrument and get a ready-mixed backing track for practice.</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#start">Run it in 4 commands</a>
+            <a class="btn btn-ghost" href="https://github.com/mbianchidev/track2stem/releases/latest">Latest release</a>
+          </div>
+          <ul class="pills" aria-label="Highlights">
+            <li>MIT licensed</li>
+            <li>CPU only, no GPU needed</li>
+            <li>Audio never leaves your host</li>
+          </ul>
+        </div>
+        <figure class="shot">
+          <img src="assets/track2stem.png" alt="Track2stem studio workspace with a source waveform, separation settings and output area" width="1440" height="2809">
+        </figure>
+      </div>
+    </section>
+
+    <section id="stems" class="band" aria-label="Stems produced">
+      <div class="wrap stems">
+        <span class="stem s1">Vocals</span>
+        <span class="stem s2">Drums</span>
+        <span class="stem s3">Bass</span>
+        <span class="stem s4">Guitar</span>
+        <span class="stem s5">Piano</span>
+        <span class="stem s6">Other</span>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="wrap">
+        <h2>Built for practice, remixing and transcription</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Six stems or four</h3>
+            <p>Default <code>htdemucs_6s</code> gives six stems. Seven alternative Demucs models produce four.</p>
+          </article>
+          <article class="card">
+            <h3>Isolate mode</h3>
+            <p>Pull out one instrument and get everything else mixed into a backing or instrumental track.</p>
+          </article>
+          <article class="card">
+            <h3>Mix without rerunning</h3>
+            <p>Adjust per-instrument levels, including inside backing tracks, after separation finishes.</p>
+          </article>
+          <article class="card">
+            <h3>Practice tools</h3>
+            <p>Local lyrics, tempo, key, tuning and section estimates, click tracks, plus guitar, bass and drum notation with MIDI.</p>
+          </article>
+          <article class="card">
+            <h3>Formats you already use</h3>
+            <p>Input MP3, WAV, FLAC, OGG, M4A or AAC. Export 320 kbps MP3, WAV or FLAC.</p>
+          </article>
+          <article class="card">
+            <h3>HTTP API</h3>
+            <p>Create jobs, poll progress, cancel and download from your own scripts. <a href="https://github.com/mbianchidev/track2stem/blob/main/docs/api.md">API reference</a>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="section alt">
+      <div class="wrap">
+        <h2>How it works</h2>
+        <ol class="flow">
+          <li><strong>React + Vite</strong><span>Upload, settings, progress, waveforms and downloads in the browser.</span></li>
+          <li><strong>Go API</strong><span>Tracks jobs, validates uploads and serves stems.</span></li>
+          <li><strong>Python processor</strong><span>Runs Demucs with bounded parallel CPU workers. FFmpeg builds mixes and conversions.</span></li>
+        </ol>
+        <p class="note">Everything runs in Docker Compose on your machine. Models download once on first use and stay cached.</p>
+      </div>
+    </section>
+
+    <section id="start" class="section">
+      <div class="wrap two">
+        <div>
+          <h2>Get started</h2>
+          <p>You need Git, Docker with Compose v2 and about 8 GB of RAM for the container runtime. No host Node.js, Go, Python or GPU.</p>
+          <p>Then open <code>http://localhost:3000</code>, drop in a file under 100 MiB and click <strong>Upload &amp; Process</strong>.</p>
+          <p class="warn"><strong>Trusted networks only.</strong> The stack has no authentication and exposes its ports on all interfaces. Read the <a href="https://github.com/mbianchidev/track2stem/blob/main/docs/configuration.md#limitations-and-data-lifecycle">limitations</a> first.</p>
+        </div>
+        <div class="code">
+          <button class="copy" type="button" data-copy="quickstart" aria-label="Copy commands">Copy</button>
+<pre id="quickstart"><code>git clone https://github.com/mbianchidev/track2stem.git
+cd track2stem
+docker compose build --no-cache
+docker compose up -d --wait --wait-timeout 300</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="plugin" class="section alt">
+      <div class="wrap two">
+        <div>
+          <p class="eyebrow">VST3 and Audio Unit</p>
+          <h2>Inside your DAW, on Apple Silicon</h2>
+          <p>The same engine and interface ship as a macOS arm64 plugin with a bundled CPU worker. No Docker, browser or separate Python install after setup. Import a file, separate it in the background, export stems.</p>
+          <a class="btn btn-ghost" href="https://github.com/mbianchidev/track2stem/blob/main/docs/native-plugin.md">Plugin install guide</a>
+        </div>
+        <ul class="checks">
+          <li>Zero-latency pass-through audio callback</li>
+          <li>Settings and job references saved with your DAW project</li>
+          <li>Per-user install, nothing system-wide modified</li>
+          <li>Offline processing, not real-time separation</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>Documentation</h2>
+        <div class="links">
+          <a href="https://github.com/mbianchidev/track2stem/blob/main/docs/usage.md">Usage</a>
+          <a href="https://github.com/mbianchidev/track2stem/blob/main/docs/configuration.md">Configuration</a>
+          <a href="https://github.com/mbianchidev/track2stem/blob/main/docs/troubleshooting.md">Troubleshooting</a>
+          <a href="https://github.com/mbianchidev/track2stem/blob/main/docs/development.md">Development</a>
+          <a href="https://github.com/mbianchidev/track2stem/blob/main/docs/roadmap.md">Roadmap</a>
+          <a href="https://github.com/mbianchidev/track2stem/blob/main/CONTRIBUTING.md">Contributing</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p>Track2stem is <a href="https://github.com/mbianchidev/track2stem/blob/main/LICENSE">MIT licensed</a>. Built on <a href="https://github.com/facebookresearch/demucs">Demucs</a>; third-party code and weights keep their own terms.</p>
+      <p><a href="https://github.com/mbianchidev/track2stem/issues">Report a bug</a> · <a href="https://synctune.it">synctune.it</a></p>
+    </div>
+  </footer>
+  <script src="app.js" defer></script>
+</body>
+</html>
