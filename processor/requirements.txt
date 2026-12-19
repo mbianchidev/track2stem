@@ -2,6 +2,8 @@ flask==3.1.3
 demucs==4.0.1
 werkzeug==3.1.9
 torchcodec
+# torch 2.16.0 fails CPU inference on macOS arm64 ("could not create a primitive").
+torch==2.15.0; sys_platform == "darwin"
 numpy==2.5.4
 scipy==1.18.1
 soundfile==0.14.0
