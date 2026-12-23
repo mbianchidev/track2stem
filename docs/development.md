@@ -232,7 +232,7 @@ Check links, assets, scripts and the `CNAME` file with Node.js:
 node scripts/check_website.mjs
 ```
 
-The [Website workflow](../.github/workflows/website.yml) runs that check on pull requests touching `website/`, and deploys to GitHub Pages on pushes to `main`. Pages uses **GitHub Actions** as its source and the custom domain `track2stem.synctune.it`, served by a `CNAME` record to `mbianchidev.github.io` in the `synctune.it` zone on Vercel DNS. The site copies `frontend/public/logo.svg`, `favicon.svg` and `docs/images/track2stem.png` into `website/assets/`; refresh them there when the originals change.
+The [Website workflow](../.github/workflows/website.yml) runs that check on pull requests touching `website/`, and deploys to GitHub Pages on pushes to `main`. The app CI skips changes that touch only the website or Markdown. Pages uses **GitHub Actions** as its source and the custom domain `track2stem.synctune.it`, served by a `CNAME` record to `mbianchidev.github.io` in the `synctune.it` zone on Vercel DNS. The site copies `frontend/public/logo.svg`, `favicon.svg` and `docs/images/track2stem.png` into `website/assets/`; refresh them there when the originals change.
 
 ## Documentation screenshot
 
