@@ -1,12 +1,23 @@
 name: CI
 
+# website.yml checks the static site, so changes to it or to Markdown skip this workflow.
 on:
   push:
     branches:
       - main
+    paths-ignore:
+      - "**/*.md"
+      - "website/**"
+      - "scripts/check_website.mjs"
+      - ".github/workflows/website.yml"
   pull_request:
     branches:
       - main
+    paths-ignore:
+      - "**/*.md"
+      - "website/**"
+      - "scripts/check_website.mjs"
+      - ".github/workflows/website.yml"
 
 # Cancel in-progress runs for the same workflow and branch
 concurrency:

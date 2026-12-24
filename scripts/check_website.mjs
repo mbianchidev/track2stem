@@ -25,7 +25,7 @@ for (const file of files.filter((f) => /\.(html|css)$/.test(f))) {
     if (/^(https?:|mailto:|data:|\/\/)/.test(ref) || ref === "") continue;
     const target = ref.startsWith("/") ? join(root, ref) : join(dirname(file), ref);
     const candidate = existsSync(target) && statSync(target).isDirectory() ? join(target, "index.html") : target;
-    if (!existsSync(candidate)) errors.push(`${relative(root, file)}: missing ${ref}`);
+    if (!existsSync(candidate) && !existsSync(`${candidate}.html`)) errors.push(`${relative(root, file)}: missing ${ref}`);
   }
   if (file.endsWith(".html") && !/<html lang="[a-z-]+"/i.test(text)) {
     errors.push(`${relative(root, file)}: <html> needs a lang attribute`);
