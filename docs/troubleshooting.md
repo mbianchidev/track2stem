@@ -23,4 +23,4 @@ docker compose logs --tail=100 backend processor
 
 To rebuild after changing an image or its dependencies, run `docker compose build --no-cache`, then recreate the affected services. Recreating the processor can discard its model cache, and restarting the backend loses its job records.
 
-If the problem persists, search [existing issues](https://github.com/mbianchidev/track2stem/issues) before reporting a reproducible bug. Include platform/runtime versions, selected model and options, error messages, and sanitized logs. Do not attach private audio or credentials.
+If the problem persists, search [existing issues](https://github.com/synctune-music/track2stem/issues) before reporting a reproducible bug. Include platform/runtime versions, selected model and options, error messages, and sanitized logs. Do not attach private audio or credentials.

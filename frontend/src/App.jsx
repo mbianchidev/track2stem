@@ -581,7 +581,7 @@ function App() {
           </a>
           <div className="header-links">
             <span className="host-label">{nativeHost ? 'Local DAW workspace' : 'Self-hosted audio separation'}</span>
-            <a href="https://github.com/mbianchidev/track2stem/blob/main/docs/usage.md" target="_blank" rel="noreferrer">
+            <a href="https://github.com/synctune-music/track2stem/blob/main/docs/usage.md" target="_blank" rel="noreferrer">
               Usage guide <Icon name="arrow" />
             </a>
           </div>
@@ -1004,7 +1004,7 @@ function App() {
 
       <footer className="App-footer">
         <p>Powered by Demucs</p>
-        <a href="https://github.com/mbianchidev/track2stem" target="_blank" rel="noreferrer">View on GitHub <Icon name="arrow" /></a>
+        <a href="https://github.com/synctune-music/track2stem" target="_blank" rel="noreferrer">View on GitHub <Icon name="arrow" /></a>
       </footer>
     </div>
   );
