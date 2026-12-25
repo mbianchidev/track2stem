@@ -26,7 +26,7 @@
           <li><a href="#how">How it works</a></li>
           <li><a href="#start">Get started</a></li>
           <li><a href="#plugin">Plugin</a></li>
-          <li><a class="btn btn-ghost" href="https://github.com/mbianchidev/track2stem">GitHub</a></li>
+          <li><a class="btn btn-ghost" href="https://github.com/synctune-music/track2stem">GitHub</a></li>
         </ul>
       </nav>
     </div>
@@ -41,7 +41,7 @@
           <p class="lead">Upload a song, choose a Demucs model, and download vocals, drums, bass, guitar, piano and the rest as separate files. Or isolate one instrument and get a ready-mixed backing track for practice.</p>
           <div class="cta">
             <a class="btn btn-primary" href="#start">Run it in 4 commands</a>
-            <a class="btn btn-ghost" href="https://github.com/mbianchidev/track2stem/releases/latest">Latest release</a>
+            <a class="btn btn-ghost" href="https://github.com/synctune-music/track2stem/releases/latest">Latest release</a>
           </div>
           <ul class="pills" aria-label="Highlights">
             <li>MIT licensed</li>
@@ -92,7 +92,7 @@
           </article>
           <article class="card">
             <h3>HTTP API</h3>
-            <p>Create jobs, poll progress, cancel and download from your own scripts. <a href="https://github.com/mbianchidev/track2stem/blob/main/docs/api.md">API reference</a>.</p>
+            <p>Create jobs, poll progress, cancel and download from your own scripts. <a href="https://github.com/synctune-music/track2stem/blob/main/docs/api.md">API reference</a>.</p>
           </article>
         </div>
       </div>
@@ -116,11 +116,11 @@
           <h2>Get started</h2>
           <p>You need Git, Docker with Compose v2 and about 8 GB of RAM for the container runtime. No host Node.js, Go, Python or GPU.</p>
           <p>Then open <code>http://localhost:3000</code>, drop in a file under 100 MiB and click <strong>Upload &amp; Process</strong>.</p>
-          <p class="warn"><strong>Trusted networks only.</strong> The stack has no authentication and exposes its ports on all interfaces. Read the <a href="https://github.com/mbianchidev/track2stem/blob/main/docs/configuration.md#limitations-and-data-lifecycle">limitations</a> first.</p>
+          <p class="warn"><strong>Trusted networks only.</strong> The stack has no authentication and exposes its ports on all interfaces. Read the <a href="https://github.com/synctune-music/track2stem/blob/main/docs/configuration.md#limitations-and-data-lifecycle">limitations</a> first.</p>
         </div>
         <div class="code">
           <button class="copy" type="button" data-copy="quickstart" aria-label="Copy commands">Copy</button>
-<pre id="quickstart"><code>git clone https://github.com/mbianchidev/track2stem.git
+<pre id="quickstart"><code>git clone https://github.com/synctune-music/track2stem.git
 cd track2stem
 docker compose build --no-cache
 docker compose up -d --wait --wait-timeout 300</code></pre>
@@ -134,7 +134,7 @@ docker compose up -d --wait --wait-timeout 300</code></pre>
           <p class="eyebrow">VST3 and Audio Unit</p>
           <h2>Inside your DAW, on Apple Silicon</h2>
           <p>The same engine and interface ship as a macOS arm64 plugin with a bundled CPU worker. No Docker, browser or separate Python install after setup. Import a file, separate it in the background, export stems.</p>
-          <a class="btn btn-ghost" href="https://github.com/mbianchidev/track2stem/blob/main/docs/native-plugin.md">Plugin install guide</a>
+          <a class="btn btn-ghost" href="https://github.com/synctune-music/track2stem/blob/main/docs/native-plugin.md">Plugin install guide</a>
         </div>
         <ul class="checks">
           <li>Zero-latency pass-through audio callback</li>
@@ -149,12 +149,12 @@ docker compose up -d --wait --wait-timeout 300</code></pre>
       <div class="wrap">
         <h2>Documentation</h2>
         <div class="links">
-          <a href="https://github.com/mbianchidev/track2stem/blob/main/docs/usage.md">Usage</a>
-          <a href="https://github.com/mbianchidev/track2stem/blob/main/docs/configuration.md">Configuration</a>
-          <a href="https://github.com/mbianchidev/track2stem/blob/main/docs/troubleshooting.md">Troubleshooting</a>
-          <a href="https://github.com/mbianchidev/track2stem/blob/main/docs/development.md">Development</a>
-          <a href="https://github.com/mbianchidev/track2stem/blob/main/docs/roadmap.md">Roadmap</a>
-          <a href="https://github.com/mbianchidev/track2stem/blob/main/CONTRIBUTING.md">Contributing</a>
+          <a href="https://github.com/synctune-music/track2stem/blob/main/docs/usage.md">Usage</a>
+          <a href="https://github.com/synctune-music/track2stem/blob/main/docs/configuration.md">Configuration</a>
+          <a href="https://github.com/synctune-music/track2stem/blob/main/docs/troubleshooting.md">Troubleshooting</a>
+          <a href="https://github.com/synctune-music/track2stem/blob/main/docs/development.md">Development</a>
+          <a href="https://github.com/synctune-music/track2stem/blob/main/docs/roadmap.md">Roadmap</a>
+          <a href="https://github.com/synctune-music/track2stem/blob/main/CONTRIBUTING.md">Contributing</a>
         </div>
       </div>
     </section>
@@ -162,8 +162,8 @@ docker compose up -d --wait --wait-timeout 300</code></pre>
 
   <footer class="foot">
     <div class="wrap">
-      <p>Track2stem is <a href="https://github.com/mbianchidev/track2stem/blob/main/LICENSE">MIT licensed</a>. Built on <a href="https://github.com/facebookresearch/demucs">Demucs</a>; third-party code and weights keep their own terms.</p>
-      <p><a href="https://github.com/mbianchidev/track2stem/issues">Report a bug</a> · <a href="https://synctune.it">synctune.it</a> · <a href="/privacy">Privacy and cookies</a></p>
+      <p>Track2stem is <a href="https://github.com/synctune-music/track2stem/blob/main/LICENSE">MIT licensed</a>. Built on <a href="https://github.com/facebookresearch/demucs">Demucs</a>; third-party code and weights keep their own terms.</p>
+      <p><a href="https://github.com/synctune-music/track2stem/issues">Report a bug</a> · <a href="https://synctune.it">synctune.it</a> · <a href="/privacy">Privacy and cookies</a></p>
     </div>
   </footer>
   <script src="app.js" defer></script>

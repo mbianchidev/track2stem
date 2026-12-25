@@ -1,12 +1,12 @@
 <img src="frontend/public/logo.svg" width="360" height="80" alt="Track2stem audio stem routing logo">
 
-[![CI](https://github.com/mbianchidev/track2stem/actions/workflows/ci.yml/badge.svg)](https://github.com/mbianchidev/track2stem/actions/workflows/ci.yml)
+[![CI](https://github.com/synctune-music/track2stem/actions/workflows/ci.yml/badge.svg)](https://github.com/synctune-music/track2stem/actions/workflows/ci.yml)
 
 Track2stem is a self-hosted web application for musicians and audio enthusiasts who want separate vocal and instrument tracks for practice, remixing, or transcription. Upload audio, choose a Demucs model, and download all available stems or one isolated instrument with a backing track.
 
 Also available as a VST.
 
-[Website](https://track2stem.synctune.it) | [Documentation](docs/README.md) | [DAW plugin](docs/native-plugin.md) | [Report a bug](https://github.com/mbianchidev/track2stem/issues) | [Roadmap](docs/roadmap.md)
+[Website](https://track2stem.synctune.it) | [Documentation](docs/README.md) | [DAW plugin](docs/native-plugin.md) | [Report a bug](https://github.com/synctune-music/track2stem/issues) | [Roadmap](docs/roadmap.md)
 
 ![Track2stem studio workspace with a generated source waveform, separation settings, and output area](docs/images/track2stem.png)
 
@@ -19,7 +19,7 @@ Also available as a VST.
 Install Git, a Docker-compatible runtime for Linux containers, and Docker Compose v2. On macOS or Windows, use a runtime that supports Linux containers. Start with at least 8 GB of RAM available to the runtime, several GB of free disk space, internet access, and free host ports 3000 and 8080.
 
 ```bash
-git clone https://github.com/mbianchidev/track2stem.git
+git clone https://github.com/synctune-music/track2stem.git
 cd track2stem
 docker compose build --no-cache
 docker compose up -d --wait --wait-timeout 300
@@ -70,7 +70,7 @@ You are responsible for everything you contribute, including AI-assisted code, d
 
 ## Contributing
 
-Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution workflow and links to developer and agent instructions. Report reproducible bugs through the [issue tracker](https://github.com/mbianchidev/track2stem/issues) without sharing private audio or credentials.
+Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution workflow and links to developer and agent instructions. Report reproducible bugs through the [issue tracker](https://github.com/synctune-music/track2stem/issues) without sharing private audio or credentials.
 
 ## License
 

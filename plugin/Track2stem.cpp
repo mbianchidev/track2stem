@@ -217,7 +217,10 @@ bool Track2stem::OnCanNavigateToURL(const char* url) {
       mExportCancelled = false;
     return true;
   }
-  if (target.rfind("https://github.com/mbianchidev/track2stem", 0) == 0 && !OpenDocumentation(url))
+  // The UI comes from the running worker, so an older one can still link to the previous owner.
+  const bool documentation = target.rfind("https://github.com/synctune-music/track2stem", 0) == 0
+    || target.rfind("https://github.com/mbianchidev/track2stem", 0) == 0;
+  if (documentation && !OpenDocumentation(url))
     SendJSONFromDelegate({{"type", "native_error"}, {"message", "Could not open the documentation link."}});
   return false;
 }

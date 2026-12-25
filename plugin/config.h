@@ -4,7 +4,7 @@
 #define PLUG_VERSION_STR "0.1.1"
 #define PLUG_UNIQUE_ID 'T2St'
 #define PLUG_MFR_ID 'T2Sm'
-#define PLUG_URL_STR "https://github.com/mbianchidev/track2stem"
+#define PLUG_URL_STR "https://github.com/synctune-music/track2stem"
 #define PLUG_EMAIL_STR ""
 #define PLUG_COPYRIGHT_STR "Copyright Track2stem contributors"
 #define PLUG_CLASS_NAME Track2stem

@@ -1,4 +1,4 @@
-module github.com/mbianchidev/track2stem/backend
+module github.com/synctune-music/track2stem/backend
 
 go 1.27.3
 
