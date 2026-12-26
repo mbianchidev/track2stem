@@ -14,7 +14,7 @@ name: "CodeQL Advanced"
 on:
   push:
     branches: [ "main" ]
-    paths-ignore: ["**/*.md"]
+    paths-ignore: ["**/*.md", "website/**", "scripts/check_website.mjs"]
   schedule:
     - cron: '36 15 * * 4'
 
